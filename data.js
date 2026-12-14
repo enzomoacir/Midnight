@@ -72,7 +72,9 @@ window.SITE = {
     {
       title: "Stella Azzurra Collaboration",
       videos: [
-        { file: "stella-extended", title: "Stella Azzurra | Extended", square: true }
+        { file: "stella-extended", title: "Stella Azzurra | Extended", square: true },
+        { file: "stella-ari",      title: "Stella Azzurra | Ari", square: true },
+        { file: "stella-fallou",   title: "Stella Azzurra | Fallou", square: true }
       ],
       photos: []
     }
