@@ -74,7 +74,7 @@ window.addEventListener("pageshow", toTop);
   /* ---------- cards ---------- */
   function card(item, list, idx, extraClass) {
     var el = document.createElement("div");
-    el.className = "card " + (extraClass || "") + (item.wide ? " wide" : "");
+    el.className = "card " + (extraClass || "") + (item.wide ? " wide" : "") + (item.square ? " square" : "");
     el.tabIndex = 0;
     el.setAttribute("role", "button");
     el.setAttribute("aria-label", "Play " + item.title);
@@ -212,6 +212,7 @@ window.addEventListener("pageshow", toTop);
   }
   renderLines($(".event-lines"), S.events);
   renderLines($(".sport-lines"), S.sportsLines);
+  renderLines($(".stella-lines"), S.stella);
 
   /* ---------- player ---------- */
   var player = $(".player"), pv = $("video", player), ptitle = $(".player-title");

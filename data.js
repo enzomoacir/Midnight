@@ -67,6 +67,17 @@ window.SITE = {
     }
   ],
 
+  /* Stella Azzurra Collaboration section. First video opens the section. */
+  stella: [
+    {
+      title: "Stella Azzurra Collaboration",
+      videos: [
+        { file: "stella-extended", title: "Stella Azzurra | Extended", square: true }
+      ],
+      photos: []
+    }
+  ],
+
   /* Each event is its own line under Events. Add photos as "photos/name.jpg" in its photos list. */
   events: [
     {
