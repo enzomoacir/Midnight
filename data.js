@@ -87,7 +87,11 @@ window.SITE = {
     },
     {
       title: "New York Renaissance (USA)",
-      videos: [ { file: "hh-ny-rens", title: "New York Renaissance", square: true } ],
+      videos: [
+        { file: "nyr-zarko",  title: "New York Renaissance | Zarko", square: true },
+        { file: "nyr-daniel", title: "New York Renaissance | Daniel", wide: true },
+        { file: "hh-ny-rens", title: "New York Renaissance", square: true }
+      ],
       photos: []
     }
   ],
