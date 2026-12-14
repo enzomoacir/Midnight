@@ -67,15 +67,27 @@ window.SITE = {
     }
   ],
 
-  /* Stella Azzurra Collaboration section. First video opens the section. */
-  stella: [
+  /* Hoops and Heritage tournament block (top of Sports). Each entry is one line inside it. */
+  hoopsHeritage: [
     {
-      title: "Stella Azzurra Collaboration",
+      title: "",
+      videos: [ { file: "hh-resume", title: "Hoops and Heritage Basketball Tournament (HUN) | Resume", hero: true } ],
+      photos: []
+    },
+    {
+      title: "Featured: Stella Azzurra (ITA)",
       videos: [
         { file: "stella-extended", title: "Stella Azzurra | Extended", square: true },
+        { file: "stella-samba",    title: "Stella Azzurra | Samba", square: true },
         { file: "stella-ari",      title: "Stella Azzurra | Ari", square: true },
-        { file: "stella-fallou",   title: "Stella Azzurra | Fallou", square: true }
+        { file: "stella-fallou",   title: "Stella Azzurra | Fallou", square: true },
+        { file: "stella-arte",     title: "La Arte De Stella Azzurra" }
       ],
+      photos: []
+    },
+    {
+      title: "New York Renaissance (USA)",
+      videos: [ { file: "hh-ny-rens", title: "New York Renaissance", square: true } ],
       photos: []
     }
   ],

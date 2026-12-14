@@ -279,11 +279,14 @@ body.settle main{animation:settle 1.1s cubic-bezier(.2,.7,.2,1)}
 @media (max-width:900px){.grid[data-list="short"]{grid-template-columns:repeat(2,1fr)}}
 
 /* stella azzurra */
-.stella-lines .event-line h3{display:none}
-.stella-lines .event-line{border-top:0;padding-top:0}
 .card.square{grid-column:span 2}
 .card.square .thumb{aspect-ratio:1/1}
 #stories,#short-form{margin-top:96px}
-.stella-lines .grid{grid-template-columns:repeat(3,1fr)}
-.stella-lines .card.square{grid-column:span 1}
-@media (max-width:700px){.stella-lines .grid{grid-template-columns:1fr}}
+/* hoops and heritage */
+.hh-lines .grid{grid-template-columns:repeat(5,1fr)}
+.hh-lines .card.square{grid-column:span 1}
+.hh-lines .event-line:first-child .grid{grid-template-columns:1fr;max-width:1100px}
+.card.lead .thumb{aspect-ratio:16/9}
+.hh-lines .card.square .thumb{aspect-ratio:1/1}
+@media (max-width:1100px){.hh-lines .grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.hh-lines .grid{grid-template-columns:repeat(2,1fr)}}

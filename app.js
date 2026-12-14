@@ -74,7 +74,7 @@ window.addEventListener("pageshow", toTop);
   /* ---------- cards ---------- */
   function card(item, list, idx, extraClass) {
     var el = document.createElement("div");
-    el.className = "card " + (extraClass || "") + (item.wide ? " wide" : "") + (item.square ? " square" : "");
+    el.className = "card " + (extraClass || "") + (item.wide ? " wide" : "") + (item.square ? " square" : "") + (item.hero ? " lead" : "");
     el.tabIndex = 0;
     el.setAttribute("role", "button");
     el.setAttribute("aria-label", "Play " + item.title);
@@ -181,9 +181,11 @@ window.addEventListener("pageshow", toTop);
     (list || []).forEach(function (ev) {
       var wrap = document.createElement("div");
       wrap.className = "event-line";
-      var h = document.createElement("h3");
-      h.textContent = ev.title;
-      wrap.appendChild(h);
+      if (ev.title) {
+        var h = document.createElement("h3");
+        h.textContent = ev.title;
+        wrap.appendChild(h);
+      }
       var g = document.createElement("div");
       g.className = "grid";
       ev.videos.forEach(function (it, i) { g.appendChild(card(it, ev.videos, i)); });
@@ -212,7 +214,7 @@ window.addEventListener("pageshow", toTop);
   }
   renderLines($(".event-lines"), S.events);
   renderLines($(".sport-lines"), S.sportsLines);
-  renderLines($(".stella-lines"), S.stella);
+  renderLines($(".hh-lines"), S.hoopsHeritage);
 
   /* ---------- player ---------- */
   var player = $(".player"), pv = $("video", player), ptitle = $(".player-title");
