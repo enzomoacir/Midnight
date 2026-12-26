@@ -27,7 +27,7 @@ window.SITE = {
   ],
 
   miniMovie: {
-    title: "Vibas Basket vs Uni Lanciano Game | Mini Movie",
+    title: "Vibas Basket vs Uni Lanciano | Final",
     intro: "One game, told in three chapters. Watch it in order.",
     chapters: [
       { file: "lanciano-2", title: "Chapter 1", sideways: true },
@@ -43,15 +43,16 @@ window.SITE = {
   ],
 
   /* Sports > Short Form: quick highlight clips */
-  sportsShort: [
-    { file: "eybl-kristof",     title: "Lukacs Norbert (HUN) UBT Workout" },
-    { file: "eybl-rotate-zpa",  title: "Zaza Pachulia Academy (GEO) Game Winner", sideways: true },
-    { file: "eybl-luka-laslo",  title: "Luca Laslo MZT Skopje (MKD)", sideways: true },
-    { file: "eybl-4k-collab",   title: "USK Praha (CZE) Shoot", sideways: true },
-    { file: "eybl-24-ukraina",  title: "Yehor Paliukh Avangard Kiev (UKR)", sideways: true },
-    { file: "eybl-oca-lob",     title: "Oscar Mukendi Lob", sideways: true },
+  eyblBudapest: [
     { file: "eybl-raph-kirschner", title: "Raphael Kirschner Hard Work Knox Talent (GER)" },
-    { file: "eybl-raph-kirschner-2", title: "Raphael Kirschner Hard Work Knox Talent (GER) | Part 2" }
+    { file: "eybl-raph-kirschner-2", title: "Raphael Kirschner Hard Work Knox Talent (GER) | Part 2" },
+    { file: "eybl-oca-lob",     title: "Oscar Mukendi Lob", sideways: true },
+    { file: "eybl-24-ukraina",  title: "Yehor Paliukh Avangard Kiev (UKR)", sideways: true },
+    { file: "eybl-4k-collab",   title: "USK Praha (CZE) Shoot", sideways: true },
+    { file: "eybl-rotate-zpa",  title: "Zaza Pachulia Academy (GEO) Game Winner", sideways: true }
+  ],
+  sportsShort: [
+    { file: "eybl-luka-laslo",  title: "Luca Laslo MZT Skopje (MKD)", sideways: true }
   ],
 
   /* Extra story lines under Sports > Stories. "instagram" = a reel/post link that plays inside the site. */
@@ -89,7 +90,7 @@ window.SITE = {
   hoopsHeritage: [
     {
       title: "",
-      videos: [ { file: "hh-resume", title: "Hoops and Heritage Basketball Tournament (HUN) | Resume", hero: true } ],
+      videos: [ { file: "hh-resume", title: "Hoops and Heritage Thanksgiving Tournament (HUN) | Resume", hero: true } ],
       photos: []
     },
     {
