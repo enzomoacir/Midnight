@@ -21,6 +21,7 @@ window.SITE = {
   ],
 
   /* The two pieces shown first when the site opens */
+  showreel: { file: "showreel", title: "Showreel" },
   featured: [
     { file: "lanciano-1",   title: "Vibas vs Lanciano | Final Chapter" },
     { file: "event-dune-1", title: "Dune Bar | Reel" }

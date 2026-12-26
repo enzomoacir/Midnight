@@ -128,6 +128,19 @@ window.addEventListener("pageshow", toTop);
     list.forEach(function (it, i) { box.appendChild(card(it, list, i)); });
   }
 
+  /* showreel: the very first thing on the page */
+  if (S.showreel && $(".reel-hero")) {
+    var rl = [S.showreel], rh = $(".reel-hero"), r = document.createElement("div");
+    r.className = "reel"; r.tabIndex = 0; r.setAttribute("role", "button");
+    r.innerHTML = '<img class="reel-bg" alt="" src="media/' + S.showreel.file + '.jpg">' +
+      '<video class="reel-fg" muted loop playsinline autoplay preload="metadata" poster="media/' + S.showreel.file + '.jpg" src="' + vsrc(S.showreel.file, true) + '"></video>' +
+      '<span class="reel-text"><span class="reel-title"></span><span class="show-cta">&#9654;&nbsp; Watch with sound</span></span>';
+    $(".reel-title", r).textContent = S.showreel.title;
+    r.addEventListener("click", function () { openPlayer(rl, 0); });
+    r.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPlayer(rl, 0); } });
+    rh.appendChild(r);
+  }
+
   /* featured: best two pieces, first thing on the page */
   var sc = $(".showcase");
   (S.featured || []).forEach(function (it, i) {
