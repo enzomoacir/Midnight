@@ -215,6 +215,7 @@ window.addEventListener("pageshow", toTop);
   renderLines($(".event-lines"), S.events);
   renderLines($(".sport-lines"), S.sportsLines);
   renderLines($(".hh-lines"), S.hoopsHeritage);
+  if (S.eyblAlicante) renderLines($(".alc-lines"), S.eyblAlicante);
 
   /* ---------- player ---------- */
   var player = $(".player"), pv = $("video", player), ptitle = $(".player-title");

@@ -68,6 +68,24 @@ window.SITE = {
   ],
 
   /* Hoops and Heritage tournament block (top of Sports). Each entry is one line inside it. */
+  eyblAlicante: [
+    {
+      title: "",
+      videos: [ { file: "alc-lucentum-caps", title: "EYBL U20 Alicante | Lucentum", hero: true } ],
+      photos: []
+    },
+    {
+      title: "",
+      videos: [
+        { file: "alc-brno",      title: "EYBL U20 Alicante | Brno", square: true },
+        { file: "alc-simon",     title: "EYBL U20 Alicante | Simon" },
+        { file: "alc-amsal",     title: "EYBL U20 Alicante | Amsal Murati" },
+        { file: "alc-mbca",      title: "EYBL U20 Alicante | MBCA Mini Film", square: true },
+        { file: "alc-hoopstarz", title: "EYBL U20 Alicante | Hoopstarz", square: true }
+      ],
+      photos: []
+    }
+  ],
   hoopsHeritage: [
     {
       title: "",
