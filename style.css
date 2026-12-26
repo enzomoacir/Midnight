@@ -307,3 +307,5 @@ body.settle main{animation:settle 1.1s cubic-bezier(.2,.7,.2,1)}
 #eybl-skopje + .feature{padding-top:8px}
 .grid[data-list="budapest"]{grid-template-columns:repeat(3,1fr)}
 @media (max-width:900px){.grid[data-list="budapest"]{grid-template-columns:repeat(2,1fr)}}
+.grid:empty{display:none}
+#stories ~ .feature,#stories + .grid:empty + .sport-lines .event-line:first-child{border-top:0;padding-top:0}

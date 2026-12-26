@@ -38,7 +38,6 @@ window.SITE = {
 
   /* Sports > Stories: story-driven pieces (shown after the mini movie) */
   sportsStories: [
-    { file: "eybl-cska",        title: "CSKA | EYBL" }
   ],
 
   /* Sports > Short Form: quick highlight clips */
@@ -49,7 +48,8 @@ window.SITE = {
     { file: "eybl-24-ukraina",  title: "Yehor Paliukh Avangard Kiev (UKR)", sideways: true },
     { file: "eybl-4k-collab",   title: "USK Praha (CZE) Shoot", sideways: true },
     { file: "eybl-rotate-zpa",  title: "Zaza Pachulia Academy (GEO) Game Winner", sideways: true },
-    { file: "eybl-coach-perry", title: "Coach Perry | EYBL Interview" }
+    { file: "eybl-coach-perry", title: "Coach Perry | EYBL Interview" },
+    { file: "eybl-cska",        title: "CSKA Sofia (BUL)" }
   ],
   sportsShort: [
   ],
