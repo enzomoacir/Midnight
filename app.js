@@ -176,7 +176,7 @@ window.addEventListener("pageshow", toTop);
   $(".play-all").addEventListener("click", function () { openPlayer(mm.chapters, 0, true); });
 
   fill('[data-list="stories"]', S.sportsStories);
-  fill('[data-list="short"]', S.sportsShort);
+  if ($('[data-list="short"]')) fill('[data-list="short"]', S.sportsShort);
   if (S.eyblBudapest) fill('[data-list="budapest"]', S.eyblBudapest);
   function renderLines(box, list) {
     (list || []).forEach(function (ev) {

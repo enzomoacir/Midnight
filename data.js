@@ -38,7 +38,6 @@ window.SITE = {
 
   /* Sports > Stories: story-driven pieces (shown after the mini movie) */
   sportsStories: [
-    { file: "eybl-coach-perry", title: "Coach Perry | EYBL Interview" },
     { file: "eybl-cska",        title: "CSKA | EYBL" }
   ],
 
@@ -49,16 +48,16 @@ window.SITE = {
     { file: "eybl-oca-lob",     title: "Oscar Mukendi Lob", sideways: true },
     { file: "eybl-24-ukraina",  title: "Yehor Paliukh Avangard Kiev (UKR)", sideways: true },
     { file: "eybl-4k-collab",   title: "USK Praha (CZE) Shoot", sideways: true },
-    { file: "eybl-rotate-zpa",  title: "Zaza Pachulia Academy (GEO) Game Winner", sideways: true }
+    { file: "eybl-rotate-zpa",  title: "Zaza Pachulia Academy (GEO) Game Winner", sideways: true },
+    { file: "eybl-coach-perry", title: "Coach Perry | EYBL Interview" }
   ],
   sportsShort: [
-    { file: "eybl-luka-laslo",  title: "Luca Laslo MZT Skopje (MKD)", sideways: true }
   ],
 
   /* Extra story lines under Sports > Stories. "instagram" = a reel/post link that plays inside the site. */
   sportsLines: [
     {
-      title: "B-Fit Calisthenics Event",
+      title: "B-Fit Calisthenics Event, Ibiza",
       videos: [
         { instagram: "https://www.instagram.com/reel/DZZpWYIqW9c/", poster: "sport-bfit-vlog", title: "B-Fit Calisthenics Event | Full Vlog", tag: "Full vlog · 10 min" },
         { file: "sport-bfit-final", title: "B-Fit Calisthenics Event | Final Edit", wide: true },
