@@ -80,8 +80,8 @@ window.SITE = {
       videos: [
         { file: "alc-brno",      title: "Brno Next Gen (CZE) | Hype Video", square: true },
         { file: "alc-simon",     title: "Simon Masamba | Lucentum (ESP) / Swedish National Team (SWE)" },
-        { file: "alc-amsal",     title: "Amsal Murati" },
-        { file: "alc-mbca",      title: "MBCA vs ABA | Final Moments", square: true },
+        { file: "alc-amsal",     title: "Amsal Murati (SUI)" },
+        { file: "alc-mbca",      title: "MBCA (NED) vs ABC (ROU) | Final Moments", square: true },
         { file: "alc-hoopstarz", title: "Hoopstarz (SUI) | First Hype Video", square: true }
       ],
       photos: []
