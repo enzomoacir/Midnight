@@ -72,17 +72,17 @@ window.SITE = {
   eyblAlicante: [
     {
       title: "",
-      videos: [ { file: "alc-lucentum-caps", title: "EYBL U20 Alicante | Lucentum", hero: true } ],
+      videos: [ { file: "alc-lucentum-caps", title: "Lucentum (ESP) vs Myerscough (GBR) | Last Minute", hero: true } ],
       photos: []
     },
     {
       title: "",
       videos: [
-        { file: "alc-brno",      title: "EYBL U20 Alicante | Brno", square: true },
-        { file: "alc-simon",     title: "EYBL U20 Alicante | Simon" },
-        { file: "alc-amsal",     title: "EYBL U20 Alicante | Amsal Murati" },
-        { file: "alc-mbca",      title: "EYBL U20 Alicante | MBCA Mini Film", square: true },
-        { file: "alc-hoopstarz", title: "EYBL U20 Alicante | Hoopstarz", square: true }
+        { file: "alc-brno",      title: "Brno Next Gen (CZE) | Hype Video", square: true },
+        { file: "alc-simon",     title: "Simon Masamba | Lucentum (ESP) / Swedish National Team (SWE)" },
+        { file: "alc-amsal",     title: "Amsal Murati" },
+        { file: "alc-mbca",      title: "MBCA vs ABA | Final Moments", square: true },
+        { file: "alc-hoopstarz", title: "Hoopstarz (SUI) | First Hype Video", square: true }
       ],
       photos: []
     }
@@ -99,7 +99,6 @@ window.SITE = {
         { file: "stella-extended", title: "Stella Azzurra | Extended", square: true },
         { file: "stella-samba",    title: "Stella Azzurra | Samba", square: true },
         { file: "stella-ari",      title: "Stella Azzurra | Ari", square: true },
-        { file: "stella-fallou",   title: "Stella Azzurra | Fallou", square: true },
         { file: "stella-arte",     title: "La Arte De Stella Azzurra" }
       ],
       photos: []
