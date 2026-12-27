@@ -98,8 +98,7 @@ window.SITE = {
       videos: [
         { file: "stella-extended", title: "Stella Azzurra | Extended", square: true },
         { file: "stella-samba",    title: "Stella Azzurra | Samba", square: true },
-        { file: "stella-ari",      title: "Stella Azzurra | Ari", square: true },
-        { file: "stella-arte",     title: "La Arte De Stella Azzurra" }
+        { file: "stella-ari",      title: "Stella Azzurra | Ari", square: true }
       ],
       photos: []
     },
